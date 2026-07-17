@@ -49,8 +49,7 @@ I've been shipping web products for 12+ years, and for the last 5 my entire work
 
 ## 📊 GitHub Stats
 
-![Pedro's GitHub stats](https://github-readme-stats.vercel.app/api?username=clusterpj&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=clusterpj&layout=compact&theme=tokyonight)
+[![Pedro's GitHub stats](https://github-stats-extended.vercel.app/api?username=clusterpj)](https://github.com/stats-organization/github-stats-extended)
 
 ## 📫 Find me
 
