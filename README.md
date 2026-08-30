@@ -20,7 +20,7 @@ I build production **AI agents, automations, and full-stack products** — solo,
 | Project | What it is | Stack |
 |---|---|---|
 | [pedrojimenez.dev](https://pedrojimenez.dev) | This portfolio + a live **AI concierge** that scopes projects and captures leads | Next.js 16 · Cloudflare Workers · D1 · DeepSeek |
-| [NextCRM](https://github.com/clusterpj/nextcrm-app) — fork | Open-source CRM I extended with a hardened web-to-lead ingest | Next.js 16 · Postgres/Prisma 7 · shadcn/ui |
+| [NextCRM](https://github.com/pedrojimenezdev/nextcrm-app) — fork | Open-source CRM I extended with a hardened web-to-lead ingest | Next.js 16 · Postgres/Prisma 7 · shadcn/ui |
 | AI dental copilot (Melow) | Multi-tenant agent that takes chart notes hands-free via WhatsApp | RAG · Qdrant · Fastify · OpenAI |
 | C21 Perdomo | Headless multilingual storefront over a WordPress catalog (~1,400 listings) | Next.js · i18n · technical SEO |
 | Social Command Center | Telegram bot → one-prompt publishing to Instagram/LinkedIn/FB/X | Automations · AI image · Zernio API |
@@ -29,7 +29,7 @@ I build production **AI agents, automations, and full-stack products** — solo,
 
 ## Currently
 
-- 🔭 Shipped **[agentkit](https://github.com/clusterpj/agentkit)** — an open-source, production-hardened AI-agent toolkit (agent loop + budget guardrails, reliable structured output, typed tool calling, tenant-safe RAG) extracted from real client work.
+- 🔭 Shipped **[agentkit](https://github.com/pedrojimenezdev/agentkit)** — an open-source, production-hardened AI-agent toolkit (agent loop + budget guardrails, reliable structured output, typed tool calling, tenant-safe RAG) extracted from real client work.
 - 🤝 Open to **contract / freelance** — AI integrations, automations, MVPs.
 - 🌱 Learning **Go** and **PyTorch**.
 - 💬 Ask me about why my whole workflow runs on Claude + Cursor, or how to ship an MVP in 3 weeks.
