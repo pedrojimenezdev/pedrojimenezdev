@@ -29,7 +29,7 @@ I build production **AI agents, automations, and full-stack products** — solo,
 
 ## Currently
 
-- 🔭 Building an **open-source AI-agent toolkit** extracted from production client work.
+- 🔭 Shipped **[agentkit](https://github.com/clusterpj/agentkit)** — an open-source, production-hardened AI-agent toolkit (agent loop + budget guardrails, reliable structured output, typed tool calling, tenant-safe RAG) extracted from real client work.
 - 🤝 Open to **contract / freelance** — AI integrations, automations, MVPs.
 - 🌱 Learning **Go** and **PyTorch**.
 - 💬 Ask me about why my whole workflow runs on Claude + Cursor, or how to ship an MVP in 3 weeks.
