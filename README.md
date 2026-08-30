@@ -2,7 +2,7 @@
 
 **Solo full-stack & AI developer** — Santiago, Dominican Republic 🇩🇴
 
-I build production **AI agents, automations, and full-stack products** — solo, in weeks, not quarters. 7 shipped projects in the last few years, including an AI dental copilot on WhatsApp, a 4-language real-estate platform, and a Telegram-to-everywhere social publishing bot.
+I build production **AI agents, automations, and full-stack products** — solo, in weeks, not quarters. 8 shipped projects in the last few years, including an AI dental copilot on WhatsApp, a 4-language real-estate platform, and a Telegram-to-everywhere social publishing bot.
 
 > The work speaks on **pedrojimenez.dev** — every project has a full case study (problem → architecture → what shipped). I'm not a content-marketing agency; I'm the person who actually builds it.
 
