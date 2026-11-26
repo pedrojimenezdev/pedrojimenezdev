@@ -53,5 +53,5 @@ Client repos stay private; the reusable AI core is public in **hardrail**.
 ## Find me
 
 - **Website** → [pedrojimenez.dev](https://pedrojimenez.dev) · **Case studies** → [/work](https://pedrojimenez.dev/work) · **Notes** → [/notes](https://pedrojimenez.dev/notes)
-- **LinkedIn** → [pedro-jimenez-97343653](https://www.linkedin.com/in/pedro-jimenez-97343653/)
+- **LinkedIn** → [pedro-jimenez-97343653](https://www.linkedin.com/in/pedrojimenezdev/)
 - **Email** → [hello@pedrojimenez.dev](mailto:hello@pedrojimenez.dev)
